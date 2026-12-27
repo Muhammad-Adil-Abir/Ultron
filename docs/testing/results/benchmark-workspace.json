@@ -1,0 +1,104 @@
+{
+ "place": "development workspace, not the user's PC",
+ "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+ "cores": 2,
+ "threads": 2,
+ "memory_gb": 7.8,
+ "program": {
+  "start_to_window_s": [
+   0.59,
+   0.41,
+   0.4,
+   0.41,
+   0.42
+  ],
+  "idle_cpu_percent": 1.9,
+  "idle_memory_mb": 139.6,
+  "create_vault_s": 0.68
+ },
+ "local_ai": {
+  "model": "SmolLM2 135M (starter)",
+  "size": 98362432,
+  "load_seconds": 0.2500627080007689,
+  "read_drive_mb_s": 8159.695123538102,
+  "engine_ram_mb": 344.162304,
+  "free_ram_mb": 7684.952064,
+  "cases": [
+   {
+    "name": "short",
+    "threads": 1,
+    "runs": 5,
+    "first_word_s": 0.018751007999526337,
+    "first_word_range": [
+     0.016584938999585574,
+     0.019133148998662364
+    ],
+    "read_tokens_s": 738.6020277982944,
+    "write_tokens_s": 125.04441061408714,
+    "write_range": [
+     89.07653087915708,
+     137.8682504737853
+    ]
+   },
+   {
+    "name": "long",
+    "threads": 1,
+    "runs": 5,
+    "first_word_s": 0.4140767610006151,
+    "first_word_range": [
+     0.4016122799985169,
+     0.596839120000368
+    ],
+    "read_tokens_s": 1075.0954147180562,
+    "write_tokens_s": 81.34091137972261,
+    "write_range": [
+     74.91340367265934,
+     92.85420563227082
+    ]
+   },
+   {
+    "name": "short",
+    "threads": 2,
+    "runs": 5,
+    "first_word_s": 0.011612524998781737,
+    "first_word_range": [
+     0.01142768199861166,
+     0.018183479998697294
+    ],
+    "read_tokens_s": 1042.9506020669385,
+    "write_tokens_s": 240.0054858396763,
+    "write_range": [
+     222.6809370979372,
+     267.19143630240984
+    ]
+   },
+   {
+    "name": "long",
+    "threads": 2,
+    "runs": 5,
+    "first_word_s": 0.3848795669982792,
+    "first_word_range": [
+     0.3790677639990463,
+     0.3974128890004067
+    ],
+    "read_tokens_s": 1155.6989089151666,
+    "write_tokens_s": 166.81406321988212,
+    "write_range": [
+     165.70269779773224,
+     175.37608426960037
+    ]
+   }
+  ],
+  "best_threads": 2,
+  "facts": {
+   "date": "2026-12-27T15:11:01",
+   "ultron": "1.1.0rc1",
+   "engine": "development",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+   "processor": "x86_64",
+   "real_cores": 2,
+   "ram_gb": 7.8,
+   "model_sha256": "b179c9523d0e6a0f98a330c7562b682750a6f8c8c15e5bc70ea373728110db53"
+  }
+ }
+}

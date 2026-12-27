@@ -1,0 +1,360 @@
+{
+ "minutes": 30.0,
+ "rounds": 599,
+ "answers": 2995,
+ "errors": [
+  "round 23: no Sir in \"L'addition de la l\u00e9g\u00e8re est une bonne pr\u00e9cision, un moyen de la pr\u00e9paration, sir\"",
+  "round 465: no Sir in \"1. Make sure you're getting enough sleep.\\n2. Avoid heavy meals before bedtime.\\n3\""
+ ],
+ "database_healthy": true,
+ "samples": [
+  {
+   "minute": 0.1,
+   "memory_mb": 169.9,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 0.64,
+   "memory_mb": 180.9,
+   "threads": 5,
+   "files": 12
+  },
+  {
+   "minute": 1.17,
+   "memory_mb": 183.0,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 1.69,
+   "memory_mb": 183.2,
+   "threads": 3,
+   "files": 11
+  },
+  {
+   "minute": 2.2,
+   "memory_mb": 183.2,
+   "threads": 3,
+   "files": 11
+  },
+  {
+   "minute": 2.75,
+   "memory_mb": 183.3,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 3.29,
+   "memory_mb": 186.9,
+   "threads": 5,
+   "files": 12
+  },
+  {
+   "minute": 3.8,
+   "memory_mb": 187.7,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 4.35,
+   "memory_mb": 187.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 4.87,
+   "memory_mb": 187.8,
+   "threads": 5,
+   "files": 12
+  },
+  {
+   "minute": 5.39,
+   "memory_mb": 187.9,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 5.92,
+   "memory_mb": 188.6,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 6.43,
+   "memory_mb": 188.6,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 6.98,
+   "memory_mb": 188.6,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 7.52,
+   "memory_mb": 188.6,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 8.04,
+   "memory_mb": 189.3,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 8.54,
+   "memory_mb": 190.4,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 9.09,
+   "memory_mb": 190.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 9.6,
+   "memory_mb": 191.3,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 10.13,
+   "memory_mb": 191.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 10.66,
+   "memory_mb": 191.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 11.18,
+   "memory_mb": 192.4,
+   "threads": 3,
+   "files": 11
+  },
+  {
+   "minute": 11.69,
+   "memory_mb": 192.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 12.22,
+   "memory_mb": 192.9,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 12.73,
+   "memory_mb": 193.4,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 13.25,
+   "memory_mb": 193.8,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 13.78,
+   "memory_mb": 193.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 14.3,
+   "memory_mb": 194.1,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 14.83,
+   "memory_mb": 194.9,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 15.38,
+   "memory_mb": 195.3,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 15.88,
+   "memory_mb": 195.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 16.39,
+   "memory_mb": 195.9,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 16.95,
+   "memory_mb": 196.0,
+   "threads": 5,
+   "files": 12
+  },
+  {
+   "minute": 17.46,
+   "memory_mb": 196.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 17.98,
+   "memory_mb": 197.1,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 18.49,
+   "memory_mb": 197.1,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 19.02,
+   "memory_mb": 198.2,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 19.54,
+   "memory_mb": 198.2,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 20.08,
+   "memory_mb": 198.3,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 20.62,
+   "memory_mb": 198.5,
+   "threads": 5,
+   "files": 12
+  },
+  {
+   "minute": 21.18,
+   "memory_mb": 198.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 21.7,
+   "memory_mb": 199.2,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 22.25,
+   "memory_mb": 199.5,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 22.75,
+   "memory_mb": 199.9,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 23.26,
+   "memory_mb": 200.2,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 23.78,
+   "memory_mb": 200.6,
+   "threads": 3,
+   "files": 11
+  },
+  {
+   "minute": 24.31,
+   "memory_mb": 201.8,
+   "threads": 3,
+   "files": 11
+  },
+  {
+   "minute": 24.84,
+   "memory_mb": 202.8,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 25.37,
+   "memory_mb": 202.9,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 25.88,
+   "memory_mb": 203.5,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 26.4,
+   "memory_mb": 203.6,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 26.9,
+   "memory_mb": 204.7,
+   "threads": 5,
+   "files": 12
+  },
+  {
+   "minute": 27.42,
+   "memory_mb": 204.7,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 27.94,
+   "memory_mb": 204.7,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 28.44,
+   "memory_mb": 204.7,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 28.98,
+   "memory_mb": 206.0,
+   "threads": 4,
+   "files": 11
+  },
+  {
+   "minute": 29.49,
+   "memory_mb": 206.6,
+   "threads": 5,
+   "files": 13
+  },
+  {
+   "minute": 30.01,
+   "memory_mb": 206.6,
+   "threads": 5,
+   "files": 13
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-27",
+ "network": "src/ultron/assets/wake/hey-ultron.bin",
+ "limits": {
+  "careful": 0.75,
+  "normal": 0.5,
+  "easily": 0.3
+ },
+ "found": {
+  "command": {
+   "phrases": 120,
+   "careful": {
+    "found": 103,
+    "median_delay_s": -0.94
+   },
+   "normal": {
+    "found": 109,
+    "median_delay_s": -0.94
+   },
+   "easily": {
+    "found": 111,
+    "median_delay_s": -0.95
+   }
+  },
+  "robots-0dB": {
+   "phrases": 96,
+   "careful": {
+    "found": 7,
+    "median_delay_s": 0.18
+   },
+   "normal": {
+    "found": 13,
+    "median_delay_s": 0.15
+   },
+   "easily": {
+    "found": 15,
+    "median_delay_s": 0.14
+   }
+  },
+  "robots-10dB": {
+   "phrases": 96,
+   "careful": {
+    "found": 20,
+    "median_delay_s": 0.18
+   },
+   "normal": {
+    "found": 35,
+    "median_delay_s": 0.19
+   },
+   "easily": {
+    "found": 43,
+    "median_delay_s": 0.18
+   }
+  },
+  "robots-20dB": {
+   "phrases": 96,
+   "careful": {
+    "found": 28,
+    "median_delay_s": 0.18
+   },
+   "normal": {
+    "found": 48,
+    "median_delay_s": 0.18
+   },
+   "easily": {
+    "found": 56,
+    "median_delay_s": 0.16
+   }
+  },
+  "robots-5dB": {
+   "phrases": 96,
+   "careful": {
+    "found": 10,
+    "median_delay_s": 0.2
+   },
+   "normal": {
+    "found": 23,
+    "median_delay_s": 0.22
+   },
+   "easily": {
+    "found": 29,
+    "median_delay_s": 0.17
+   }
+  },
+  "robots-quiet": {
+   "phrases": 96,
+   "careful": {
+    "found": 36,
+    "median_delay_s": 0.21
+   },
+   "normal": {
+    "found": 50,
+    "median_delay_s": 0.19
+   },
+   "easily": {
+    "found": 65,
+    "median_delay_s": 0.18
+   }
+  },
+  "robots-room": {
+   "phrases": 96,
+   "careful": {
+    "found": 25,
+    "median_delay_s": 0.24
+   },
+   "normal": {
+    "found": 40,
+    "median_delay_s": 0.18
+   },
+   "easily": {
+    "found": 53,
+    "median_delay_s": 0.17
+   }
+  },
+  "voices-0dB": {
+   "phrases": 380,
+   "careful": {
+    "found": 174,
+    "median_delay_s": 0.01
+   },
+   "normal": {
+    "found": 202,
+    "median_delay_s": 0.0
+   },
+   "easily": {
+    "found": 223,
+    "median_delay_s": -0.01
+   }
+  },
+  "voices-10dB": {
+   "phrases": 380,
+   "careful": {
+    "found": 332,
+    "median_delay_s": -0.0
+   },
+   "normal": {
+    "found": 351,
+    "median_delay_s": -0.02
+   },
+   "easily": {
+    "found": 357,
+    "median_delay_s": -0.04
+   }
+  },
+  "voices-20dB": {
+   "phrases": 380,
+   "careful": {
+    "found": 367,
+    "median_delay_s": -0.03
+   },
+   "normal": {
+    "found": 373,
+    "median_delay_s": -0.04
+   },
+   "easily": {
+    "found": 376,
+    "median_delay_s": -0.06
+   }
+  },
+  "voices-5dB": {
+   "phrases": 380,
+   "careful": {
+    "found": 268,
+    "median_delay_s": 0.01
+   },
+   "normal": {
+    "found": 284,
+    "median_delay_s": -0.01
+   },
+   "easily": {
+    "found": 298,
+    "median_delay_s": -0.04
+   }
+  },
+  "voices-quiet": {
+   "phrases": 380,
+   "careful": {
+    "found": 367,
+    "median_delay_s": -0.03
+   },
+   "normal": {
+    "found": 374,
+    "median_delay_s": -0.04
+   },
+   "easily": {
+    "found": 377,
+    "median_delay_s": -0.06
+   }
+  },
+  "voices-room": {
+   "phrases": 380,
+   "careful": {
+    "found": 347,
+    "median_delay_s": -0.01
+   },
+   "normal": {
+    "found": 364,
+    "median_delay_s": -0.02
+   },
+   "easily": {
+    "found": 369,
+    "median_delay_s": -0.04
+   }
+  }
+ },
+ "false_alarms": {
+  "home": {
+   "hours": 3.0,
+   "careful": {
+    "alarms": 0
+   },
+   "normal": {
+    "alarms": 0
+   },
+   "easily": {
+    "alarms": 1
+   }
+  },
+  "music": {
+   "hours": 0.25,
+   "careful": {
+    "alarms": 0
+   },
+   "normal": {
+    "alarms": 0
+   },
+   "easily": {
+    "alarms": 0
+   }
+  },
+  "near": {
+   "hours": 0.85,
+   "careful": {
+    "alarms": 15,
+    "after": {
+     "hey ultra": 4,
+     "ok ultron": 2,
+     "hey i'll try on this": 2,
+     "Hey Elton": 2,
+     "hey old friend": 1,
+     "hey neutron": 1,
+     "hey elton": 1,
+     "hey ultra one": 1,
+     "Ultra": 1
+    }
+   },
+   "normal": {
+    "alarms": 21,
+    "after": {
+     "hey ultra": 5,
+     "hey i'll try on this": 3,
+     "ok ultron": 2,
+     "Hey Elton": 2,
+     "hey old friend": 1,
+     "hey neutron": 1,
+     "hi ultron": 1,
+     "hey electron": 1,
+     "hey elton": 1,
+     "hey ultra one": 1,
+     "hey ultrasound": 1,
+     "hey ultraman": 1
+    }
+   },
+   "easily": {
+    "alarms": 27,
+    "after": {
+     "Hey Elton": 6,
+     "hey ultra": 5,
+     "hey i'll try on this": 3,
+     "ok ultron": 2,
+     "hey old friend": 1,
+     "hey voltron": 1,
+     "hey neutron": 1,
+     "hi ultron": 1,
+     "hey electron": 1,
+     "hey elton": 1,
+     "hey ultra one": 1,
+     "hey cauldron": 1
+    }
+   },
+   "phrases": 1324
+  },
+  "noise": {
+   "hours": 0.66,
+   "careful": {
+    "alarms": 0
+   },
+   "normal": {
+    "alarms": 0
+   },
+   "easily": {
+    "alarms": 1
+   }
+  },
+  "otherwords": {
+   "hours": 1.83,
+   "careful": {
+    "alarms": 0
+   },
+   "normal": {
+    "alarms": 0
+   },
+   "easily": {
+    "alarms": 0
+   }
+  },
+  "people": {
+   "hours": 3.76,
+   "careful": {
+    "alarms": 0
+   },
+   "normal": {
+    "alarms": 1
+   },
+   "easily": {
+    "alarms": 3
+   }
+  },
+  "people2": {
+   "hours": 3.31,
+   "careful": {
+    "alarms": 1
+   },
+   "normal": {
+    "alarms": 1
+   },
+   "easily": {
+    "alarms": 3
+   }
+  }
+ },
+ "other_engines": {
+  "PocketSphinx 5.1.1": {
+   "pos-voices-quiet": "found 290/380 = 76.3% cpu 2.3%",
+   "pos-voices-10dB": "found 239/380 = 62.9% cpu 2.6%",
+   "neg-people": "3 false in 2.00 h = 1.50/h cpu 2.2%",
+   "neg-near": "140 false in 0.85 h = 164.42/h cpu 2.2%"
+  },
+  "sherpa-onnx 2.0.4, GigaSpeech 3.3M": {
+   "pos-voices-quiet": "found 177/380 = 46.6% cpu 1.5%",
+   "pos-voices-10dB": "found 147/380 = 38.7% cpu 1.6%",
+   "neg-people": "0 false in 2.00 h = 0.00/h cpu 1.5%",
+   "neg-near": "4 false in 0.85 h = 4.70/h cpu 1.5%"
+  }
+ },
+ "people": {
+  "view glass": [
+   "view glass people, noise None [(0.3, 97.7), (0.5, 97.0), (0.75, 96.0)] % of 399",
+   "view glass people, noise 10 [(0.3, 90.5), (0.5, 87.7), (0.75, 84.7)] % of 399",
+   "other words by people: [(0.3, 1), (0.5, 0), (0.75, 0)] of 522"
+  ],
+  "smart mirror": [
+   "smart mirror people, noise None [(0.3, 99.7), (0.5, 99.7), (0.75, 99.7)] % of 369",
+   "smart mirror people, noise 10 [(0.3, 95.9), (0.5, 94.0), (0.75, 91.9)] % of 369",
+   "other words by people: [(0.3, 0), (0.5, 0), (0.75, 0)] of 532"
+  ]
+ },
+ "resources": {
+  "computer": "workspace, one processor core",
+  "window_silence": 0.1,
+  "listener_silence": 1.5,
+  "window_noise": 0.1,
+  "listener_noise": 7.0,
+  "engine_quiet_room": 0.4,
+  "engine_speech": 5.1,
+  "listener_memory_mb": 52,
+  "phrase_to_reaction_s": 0.7,
+  "stop_ms": 3
+ }
+}

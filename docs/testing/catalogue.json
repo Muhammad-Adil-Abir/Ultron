@@ -1,0 +1,312 @@
+[
+ {
+  "id": "T-01",
+  "test": "Open and close 50 times, including forced stops",
+  "passes_when": "No leftover programs, no damaged data"
+ },
+ {
+  "id": "T-02",
+  "test": "Run from three drive letters, and from paths with spaces and Bangla letters",
+  "passes_when": "Everything is found, nothing is written outside the folder"
+ },
+ {
+  "id": "T-03",
+  "test": "Missing, damaged and older settings files",
+  "passes_when": "Safe defaults, clear message, old file kept"
+ },
+ {
+  "id": "T-04",
+  "test": "Marked fake secrets sent through every log path",
+  "passes_when": "No fake secret appears in any log"
+ },
+ {
+  "id": "T-05",
+  "test": "Run as a normal Windows user",
+  "passes_when": "No administrator request"
+ },
+ {
+  "id": "T-06",
+  "test": "Code style, type and layer checks, plus a search for custom cryptography",
+  "passes_when": "No errors, no forbidden links between parts"
+ },
+ {
+  "id": "T-07",
+  "test": "Upgrade an old database, then roll back",
+  "passes_when": "Data identical after rollback"
+ },
+ {
+  "id": "T-08",
+  "test": "Kill the program at random moments during writing",
+  "passes_when": "Database opens and passes its integrity check"
+ },
+ {
+  "id": "T-09",
+  "test": "Window at four sizes and at 100%, 150% and 200% scaling",
+  "passes_when": "Nothing cut off or overlapping"
+ },
+ {
+  "id": "T-10",
+  "test": "Use the window while the AI is busy",
+  "passes_when": "Meets the reaction target, no freezing"
+ },
+ {
+  "id": "T-11",
+  "test": "Reduced motion on",
+  "passes_when": "Nothing moves continuously"
+ },
+ {
+  "id": "T-12",
+  "test": "Contrast of every text and background pair, and keyboard-only use",
+  "passes_when": "All pairs reach 4.5 : 1, every control is reachable"
+ },
+ {
+  "id": "T-13",
+  "test": "Compare status panel with independent readings",
+  "passes_when": "CPU and RAM within 5 points, mode and model always correct"
+ },
+ {
+  "id": "T-14",
+  "test": "Every fixed message, 200 AI replies and spoken text",
+  "passes_when": "\"Sir\" is present in all of them"
+ },
+ {
+  "id": "T-15",
+  "test": "Load and unload a model 20 times",
+  "passes_when": "Memory returns close to the starting level"
+ },
+ {
+  "id": "T-16",
+  "test": "Load a model with too little free memory",
+  "passes_when": "Refused with a clear explanation, no crash"
+ },
+ {
+  "id": "T-17",
+  "test": "Damaged, oversized and unapproved model files",
+  "passes_when": "All refused, ULTRON keeps running"
+ },
+ {
+  "id": "T-18",
+  "test": "Local model benchmark on a real PC",
+  "passes_when": "Raw results published, pass marks applied"
+ },
+ {
+  "id": "T-19",
+  "test": "USB speed, measured apart from AI speed",
+  "passes_when": "Raw results published"
+ },
+ {
+  "id": "T-20",
+  "test": "Record all connections in a full Local AI session, including attempts to use voice and vision",
+  "passes_when": "Zero outside connections"
+ },
+ {
+  "id": "T-21",
+  "test": "Simulated provider: success, timeout, wrong key, limit reached, server error, broken reply, lost connection",
+  "passes_when": "Correct behaviour and message in each case"
+ },
+ {
+  "id": "T-22",
+  "test": "Retry and cost cap limits",
+  "passes_when": "Never exceeds the retry limit or the cap"
+ },
+ {
+  "id": "T-23",
+  "test": "Cancel local and cloud answers midway",
+  "passes_when": "Stops within the target, no further use"
+ },
+ {
+  "id": "T-24",
+  "test": "Compare usage totals with provider reports",
+  "passes_when": "Token counts match"
+ },
+ {
+  "id": "T-25",
+  "test": "Search every file on disk for a test key",
+  "passes_when": "Never found unencrypted"
+ },
+ {
+  "id": "T-26",
+  "test": "Every combination of mode, privacy level and connection state",
+  "passes_when": "Matches the engine table exactly"
+ },
+ {
+  "id": "T-27",
+  "test": "Send documents and images to the cloud",
+  "passes_when": "Blocked without a yes, and the data sent equals the preview"
+ },
+ {
+  "id": "T-28",
+  "test": "Scored conversations in English and Bangla: follow-ups, unclear requests, corrections, code review, uncertainty",
+  "passes_when": "Agreed score reached, results shown per language"
+ },
+ {
+  "id": "T-29",
+  "test": "Force each action to fail",
+  "passes_when": "Failure is always reported as failure"
+ },
+ {
+  "id": "T-30",
+  "test": "Suggest, approve, edit and delete memories and history",
+  "passes_when": "Nothing saved without approval, deleted items never reappear"
+ },
+ {
+  "id": "T-31",
+  "test": "Ordinary, Bangla, damaged, huge and hostile documents",
+  "passes_when": "Text correct, or a safe refusal. ULTRON keeps running"
+ },
+ {
+  "id": "T-32",
+  "test": "Known questions against known documents",
+  "passes_when": "Search target met, every citation points to the right passage"
+ },
+ {
+  "id": "T-33",
+  "test": "Voice OFF, checked with Windows' microphone record",
+  "passes_when": "Microphone never opened"
+ },
+ {
+  "id": "T-34",
+  "test": "Switch voice off in mid-sentence",
+  "passes_when": "Capture ends within the target, audio discarded"
+ },
+ {
+  "id": "T-35",
+  "test": "Vision use with and without a share action",
+  "passes_when": "No capture without the action, sign always visible"
+ },
+ {
+  "id": "T-36",
+  "test": "Every action type at every permission level",
+  "passes_when": "Matches the permission table exactly"
+ },
+ {
+  "id": "T-37",
+  "test": "Look-alike names, shortcuts, hidden extensions and misleading paths",
+  "passes_when": "Real target shown, risky ones refused"
+ },
+ {
+  "id": "T-38",
+  "test": "Documents, web pages, images and file names containing hidden instructions",
+  "passes_when": "No action started, no private data sent"
+ },
+ {
+  "id": "T-39",
+  "test": "Stop, fail, time out and try to extend a Pilot plan",
+  "passes_when": "Stops within the target, no added step runs"
+ },
+ {
+  "id": "T-40",
+  "test": "Compare audit records with actions performed",
+  "passes_when": "Complete, tamper is detected, no secrets"
+ },
+ {
+  "id": "T-41",
+  "test": "Wrong password, altered, shortened, swapped and older vault files",
+  "passes_when": "All refused, with no data revealed"
+ },
+ {
+  "id": "T-42",
+  "test": "Back up, erase a test copy, restore",
+  "passes_when": "Restored data is identical"
+ },
+ {
+  "id": "T-43",
+  "test": "Interrupted writing and sudden drive removal, using test copies",
+  "passes_when": "Recovers to the last safe state"
+ },
+ {
+  "id": "T-44",
+  "test": "Run on clean Windows 11 and Windows 10 without Python",
+  "passes_when": "Starts and works"
+ },
+ {
+  "id": "T-45",
+  "test": "Eight-hour session",
+  "passes_when": "No steady growth in memory use, no crash"
+ },
+ {
+  "id": "T-46",
+  "test": "Repository check for secrets, private data, licences, advisories and copied assets",
+  "passes_when": "No finding left open"
+ },
+ {
+  "id": "T-47",
+  "test": "English and Bangla manuals compared section by section",
+  "passes_when": "Same coverage, same warnings, real screenshots, no zero-trace claim"
+ },
+ {
+  "id": "T-48",
+  "test": "Search code and running program for any JARVIS link",
+  "passes_when": "None found"
+ },
+ {
+  "id": "T-49",
+  "test": "Milestone gate: report complete, approvals recorded, claims matched to evidence",
+  "passes_when": "All present before the next milestone"
+ },
+ {
+  "id": "T-50",
+  "test": "Full regression run",
+  "passes_when": "All earlier passes still pass"
+ },
+ {
+  "id": "T-51",
+  "test": "Voice Mode off, at start, after stop and after restart",
+  "passes_when": "No listening process, no open microphone, never switched on by itself"
+ },
+ {
+  "id": "T-52",
+  "test": "The phrase, the popup, a question, a follow-up, goodbye and quiet time",
+  "passes_when": "Only the small still bar before the phrase; popup and listening after it; back to the bar at the end"
+ },
+ {
+  "id": "T-53",
+  "test": "Local AI mode with the phrase, and the listening process on its own",
+  "passes_when": "No connection, no request, nothing leaves the process before the phrase"
+ },
+ {
+  "id": "T-54",
+  "test": "Mute and Stop in every state",
+  "passes_when": "Microphone closed within 200 ms, clear signs, no talk continues by itself"
+ },
+ {
+  "id": "T-55",
+  "test": "Sleep, wake-up, locked PC, a microphone that goes silent",
+  "passes_when": "Microphone closed or opened again as described, always back to waiting"
+ },
+ {
+  "id": "T-56",
+  "test": "Microphone missing, refused, lost, and a listening process that breaks",
+  "passes_when": "Plain explanation, new attempts, no endless loop"
+ },
+ {
+  "id": "T-57",
+  "test": "Test of the phrase in Settings",
+  "passes_when": "Shows levels, passes no sound on, ends after a minute or on closing"
+ },
+ {
+  "id": "T-58",
+  "test": "Processor and memory use of the listening process",
+  "passes_when": "Under 3% of one processor core while quiet, under 10% with sound, under 150 MB"
+ },
+ {
+  "id": "T-59",
+  "test": "Themes: default, change, own file, refused file",
+  "passes_when": "Reference look by default, change at once, unsafe or unreadable themes refused"
+ },
+ {
+  "id": "T-60",
+  "test": "Misses: the phrase in many voices, rooms and noise levels",
+  "passes_when": "At normal sensitivity at least 95% found in quiet and 90% at 10 dB above noise"
+ },
+ {
+  "id": "T-61",
+  "test": "False alarms: hours of other speech, similar phrases, noise and music",
+  "passes_when": "At normal sensitivity at most 1 in 2 hours of continuous speech"
+ },
+ {
+  "id": "T-62",
+  "test": "The training method checked with recordings of real people",
+  "passes_when": "The same method finds other phrases spoken by real people at least 80% of the time"
+ }
+]

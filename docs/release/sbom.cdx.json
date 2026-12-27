@@ -1,0 +1,819 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:8f8d0d9d-2d30-52d8-9db7-cdbcdf95ae89",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "ultron-portable-ai",
+   "version": "1.1.0rc1"
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "Python",
+   "version": "3.14.6 (python-build-standalone)",
+   "licenses": [
+    {
+     "license": {
+      "name": "PSF-2.0"
+     }
+    }
+   ],
+   "description": "Runs ULTRON",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/astral-sh/python-build-standalone"
+    }
+   ],
+   "purl": "pkg:generic/python@3.14.6"
+  },
+  {
+   "type": "library",
+   "name": "annotated-types",
+   "version": "0.8.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Needed by Pydantic",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/annotated-types/0.8.0/"
+    }
+   ],
+   "purl": "pkg:pypi/annotated-types@0.8.0"
+  },
+  {
+   "type": "library",
+   "name": "anyio",
+   "version": "4.16.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Needed by HTTPX",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/anyio/4.16.0/"
+    }
+   ],
+   "purl": "pkg:pypi/anyio@4.16.0"
+  },
+  {
+   "type": "library",
+   "name": "certifi",
+   "version": "2026.11.20",
+   "licenses": [
+    {
+     "license": {
+      "name": "MPL-2.0"
+     }
+    }
+   ],
+   "description": "Trusted certificates for provider connections",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/certifi/2026.11.20/"
+    }
+   ],
+   "purl": "pkg:pypi/certifi@2026.11.20"
+  },
+  {
+   "type": "library",
+   "name": "cffi",
+   "version": "2.1.1",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT-0"
+     }
+    }
+   ],
+   "description": "Needed by sounddevice",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/cffi/2.1.1/"
+    }
+   ],
+   "purl": "pkg:pypi/cffi@2.1.1"
+  },
+  {
+   "type": "library",
+   "name": "cryptography",
+   "version": "51.0.1",
+   "licenses": [
+    {
+     "license": {
+      "name": "Apache-2.0 OR BSD-3-Clause"
+     }
+    }
+   ],
+   "description": "Vault and backup encryption (AES-GCM, Argon2id, HKDF)",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/cryptography/51.0.1/"
+    }
+   ],
+   "purl": "pkg:pypi/cryptography@51.0.1"
+  },
+  {
+   "type": "library",
+   "name": "h11",
+   "version": "0.16.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "HTTP protocol, needed by HTTPX",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/h11/0.16.0/"
+    }
+   ],
+   "purl": "pkg:pypi/h11@0.16.0"
+  },
+  {
+   "type": "library",
+   "name": "httpcore",
+   "version": "1.0.9",
+   "licenses": [
+    {
+     "license": {
+      "name": "BSD-3-Clause"
+     }
+    }
+   ],
+   "description": "Needed by HTTPX",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/httpcore/1.0.9/"
+    }
+   ],
+   "purl": "pkg:pypi/httpcore@1.0.9"
+  },
+  {
+   "type": "library",
+   "name": "httpx",
+   "version": "0.29.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "BSD-3-Clause"
+     }
+    }
+   ],
+   "description": "Connections to the local engine and to cloud providers",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/httpx/0.29.0/"
+    }
+   ],
+   "purl": "pkg:pypi/httpx@0.29.0"
+  },
+  {
+   "type": "library",
+   "name": "idna",
+   "version": "3.22",
+   "licenses": [
+    {
+     "license": {
+      "name": "BSD-3-Clause"
+     }
+    }
+   ],
+   "description": "Internet names, needed by HTTPX",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/idna/3.22/"
+    }
+   ],
+   "purl": "pkg:pypi/idna@3.22"
+  },
+  {
+   "type": "library",
+   "name": "lxml",
+   "version": "6.2.1",
+   "licenses": [
+    {
+     "license": {
+      "name": "BSD-3-Clause"
+     }
+    }
+   ],
+   "description": "Needed by python-docx",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/lxml/6.2.1/"
+    }
+   ],
+   "purl": "pkg:pypi/lxml@6.2.1"
+  },
+  {
+   "type": "library",
+   "name": "pillow",
+   "version": "13.0.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT-CMU"
+     }
+    }
+   ],
+   "description": "Reads and cleans pictures",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/pillow/13.0.0/"
+    }
+   ],
+   "purl": "pkg:pypi/pillow@13.0.0"
+  },
+  {
+   "type": "library",
+   "name": "psutil",
+   "version": "7.2.2",
+   "licenses": [
+    {
+     "license": {
+      "name": "BSD-3-Clause"
+     }
+    }
+   ],
+   "description": "CPU and memory readings",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/psutil/7.2.2/"
+    }
+   ],
+   "purl": "pkg:pypi/psutil@7.2.2"
+  },
+  {
+   "type": "library",
+   "name": "pydantic",
+   "version": "2.14.4",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Checks settings and actions",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/pydantic/2.14.4/"
+    }
+   ],
+   "purl": "pkg:pypi/pydantic@2.14.4"
+  },
+  {
+   "type": "library",
+   "name": "pydantic_core",
+   "version": "2.50.5",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Needed by Pydantic",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/pydantic_core/2.50.5/"
+    }
+   ],
+   "purl": "pkg:pypi/pydantic_core@2.50.5"
+  },
+  {
+   "type": "library",
+   "name": "pyopen-wakeword",
+   "version": "1.1.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "Apache-2.0"
+     }
+    }
+   ],
+   "description": "Finds “Hey, ULTRON”: the TensorFlow Lite library and two feature networks. Its phrase models are not shipped",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/pyopen-wakeword/1.1.0/"
+    }
+   ],
+   "purl": "pkg:pypi/pyopen-wakeword@1.1.0"
+  },
+  {
+   "type": "library",
+   "name": "pypdfium2",
+   "version": "5.16.1",
+   "licenses": [
+    {
+     "license": {
+      "name": "BSD-3-Clause, Apache-2.0, dependency licenses"
+     }
+    }
+   ],
+   "description": "Reads PDF text, with PDFium inside",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/pypdfium2/5.16.1/"
+    }
+   ],
+   "purl": "pkg:pypi/pypdfium2@5.16.1"
+  },
+  {
+   "type": "library",
+   "name": "PySide6_Essentials",
+   "version": "6.12.1",
+   "licenses": [
+    {
+     "license": {
+      "name": "LGPL-3.0-only"
+     }
+    }
+   ],
+   "description": "The interface (Qt for Python), used unchanged as separate libraries",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/PySide6_Essentials/6.12.1/"
+    }
+   ],
+   "purl": "pkg:pypi/pyside6_essentials@6.12.1"
+  },
+  {
+   "type": "library",
+   "name": "python-docx",
+   "version": "1.2.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Reads Word documents",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/python-docx/1.2.0/"
+    }
+   ],
+   "purl": "pkg:pypi/python-docx@1.2.0"
+  },
+  {
+   "type": "library",
+   "name": "shiboken6",
+   "version": "6.12.1",
+   "licenses": [
+    {
+     "license": {
+      "name": "LGPL-3.0-only"
+     }
+    }
+   ],
+   "description": "Needed by Qt for Python",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/shiboken6/6.12.1/"
+    }
+   ],
+   "purl": "pkg:pypi/shiboken6@6.12.1"
+  },
+  {
+   "type": "library",
+   "name": "sounddevice",
+   "version": "0.5.6",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Microphone and speaker access, with PortAudio inside",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/sounddevice/0.5.6/"
+    }
+   ],
+   "purl": "pkg:pypi/sounddevice@0.5.6"
+  },
+  {
+   "type": "library",
+   "name": "sqlcipher3",
+   "version": "0.7.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "Zlib"
+     }
+    }
+   ],
+   "description": "Encrypted database, with SQLCipher and OpenSSL inside",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/sqlcipher3/0.7.0/"
+    }
+   ],
+   "purl": "pkg:pypi/sqlcipher3@0.7.0"
+  },
+  {
+   "type": "library",
+   "name": "typing_extensions",
+   "version": "4.16.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "PSF-2.0"
+     }
+    }
+   ],
+   "description": "Needed by Pydantic",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/typing_extensions/4.16.0/"
+    }
+   ],
+   "purl": "pkg:pypi/typing_extensions@4.16.0"
+  },
+  {
+   "type": "library",
+   "name": "typing-inspection",
+   "version": "0.4.5",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Needed by Pydantic",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pypi.org/project/typing-inspection/0.4.5/"
+    }
+   ],
+   "purl": "pkg:pypi/typing-inspection@0.4.5"
+  },
+  {
+   "type": "library",
+   "name": "llama.cpp",
+   "version": "1.2.0, tag b13723",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Runs local AI models",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/ggml-org/llama.cpp"
+    }
+   ],
+   "purl": "pkg:github/ggml-org/llama.cpp@b13723"
+  },
+  {
+   "type": "library",
+   "name": "cpp-httplib",
+   "version": "in llama.cpp",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Local web server inside llama.cpp",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/yhirose/cpp-httplib"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "JSON for Modern C++",
+   "version": "in llama.cpp",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "JSON inside llama.cpp",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/nlohmann/json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "miniaudio",
+   "version": "in llama.cpp",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT-0"
+     }
+    }
+   ],
+   "description": "Sound file reading inside llama.cpp",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/mackron/miniaudio"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Wuffs",
+   "version": "in llama.cpp",
+   "licenses": [
+    {
+     "license": {
+      "name": "Apache-2.0 OR MIT"
+     }
+    }
+   ],
+   "description": "Picture reading inside llama.cpp",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/google/wuffs"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "xxHash, SHA-1 and SHA-256 helpers",
+   "version": "in llama.cpp",
+   "licenses": [
+    {
+     "license": {
+      "name": "BSD-2-Clause, public domain"
+     }
+    }
+   ],
+   "description": "File checks inside llama.cpp",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/ggml-org/llama.cpp/tree/master/vendor/hash"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "SQLCipher",
+   "version": "4.22",
+   "licenses": [
+    {
+     "license": {
+      "name": "BSD-3-Clause"
+     }
+    }
+   ],
+   "description": "Database encryption, inside sqlcipher3",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/sqlcipher/sqlcipher"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PortAudio",
+   "version": "19.7",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "description": "Sound access, inside sounddevice",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/PortAudio/portaudio"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PDFium",
+   "version": "in pypdfium2",
+   "licenses": [
+    {
+     "license": {
+      "name": "Apache-2.0 and BSD-3-Clause"
+     }
+    }
+   ],
+   "description": "PDF reader, inside pypdfium2",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://pdfium.googlesource.com/pdfium"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "OpenSSL",
+   "version": "in cryptography and sqlcipher3",
+   "licenses": [
+    {
+     "license": {
+      "name": "Apache-2.0"
+     }
+    }
+   ],
+   "description": "Encryption building blocks",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://www.openssl.org"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "TensorFlow Lite",
+   "version": "in pyopen-wakeword",
+   "licenses": [
+    {
+     "license": {
+      "name": "Apache-2.0"
+     }
+    }
+   ],
+   "description": "Runs the small networks that find the phrase",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/tensorflow/tensorflow"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Google speech embedding model",
+   "version": "in pyopen-wakeword",
+   "licenses": [
+    {
+     "license": {
+      "name": "Apache-2.0"
+     }
+    }
+   ],
+   "description": "Describes speech for the phrase network; converted by openWakeWord",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/dscripka/openWakeWord"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Inter",
+   "version": "6.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "OFL-1.1"
+     }
+    }
+   ],
+   "description": "Interface font",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/rsms/inter"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "JetBrains Mono",
+   "version": "6.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "OFL-1.1"
+     }
+    }
+   ],
+   "description": "Interface font",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/JetBrains/JetBrainsMono"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Barlow and Barlow Condensed",
+   "version": "6.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "OFL-1.1"
+     }
+    }
+   ],
+   "description": "Interface fonts",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/jpt/barlow"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Noto Sans Bengali",
+   "version": "6.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "OFL-1.1"
+     }
+    }
+   ],
+   "description": "Bangla text",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/notofonts/bengali"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "SmolLM2-135M-Instruct",
+   "version": "Q4_1 GGUF",
+   "licenses": [
+    {
+     "license": {
+      "name": "Apache-2.0"
+     }
+    }
+   ],
+   "description": "Small starter model, separate download",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct"
+    }
+   ]
+  }
+ ]
+}

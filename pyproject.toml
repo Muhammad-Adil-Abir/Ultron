@@ -1,0 +1,82 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultron-portable-ai"
+version = "1.1.0rc1"
+description = "Portable hybrid (local + cloud) AI desktop assistant for Windows"
+readme = "README.md"
+requires-python = ">=3.14"
+# The final licence is the owner's decision (see docs/release/LICENSE_DECISION.md).
+dependencies = [
+  "PySide6-Essentials>=6.12,<7",
+  "httpx>=0.29,<0.30",
+  "pydantic>=2.14,<3",
+  "pypdfium2>=5.16,<6",
+  "python-docx>=1.2,<2",
+  "sqlcipher3>=0.7,<0.8",
+  "cryptography>=51,<52",
+  "psutil>=7.2,<8",
+  "Pillow>=13,<14",
+  "sounddevice>=0.5.6,<0.6",
+  "pyopen-wakeword==1.1.0",  # only its library and two feature networks are used; see docs/testing/WAKE_WORD_EVALUATION.md
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.2", "pytest-qt>=4.5", "hypothesis>=6.179", "ruff>=0.17", "mypy>=2.5", "pip-audit>=2.10", "markdown>=3.8", "pefile>=2024.8"]
+
+[project.gui-scripts]
+ultron = "ultron.launcher.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ultron = ["assets/*", "assets/fonts/*", "assets/themes/*", "assets/wake/*", "local_ai/catalog.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+qt_api = "pyside6"
+markers = [
+  "tid(id): catalogue test ID from the M0 specification",
+  "engine: needs a compiled llama-server and a real GGUF model",
+  "audio: needs a (virtual) sound server",
+  "pilot_gate: must pass before Pilot may be enabled in a build",
+]
+
+[tool.ruff]
+output-format = "concise"
+line-length = 140
+target-version = "py314"
+src = ["src", "tests", "tools"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "C4", "PIE", "RET", "SIM", "PTH"]
+ignore = ["E501", "S608", "S101", "S603", "S607", "SIM105", "SIM108", "RET505", "B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B", "PTH", "SIM", "E501"]
+"src/ultron/intelligence/commands.py" = ["E501"]
+"tools/*" = ["S", "PTH", "E501"]
+"tools/wake/*" = ["S", "PTH", "E501", "E731", "E741", "B007", "B905", "SIM115", "SIM102"]  # research scripts, written close to the mathematics
+
+[tool.mypy]
+plugins = ["pydantic.mypy"]
+python_version = "3.14"
+files = ["src/ultron"]
+strict = false
+disallow_untyped_defs = true
+check_untyped_defs = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+no_implicit_optional = true
+
+[[tool.mypy.overrides]]
+module = ["ultron.interface.*"]
+disable_error_code = ["func-returns-value"]
+
+[[tool.mypy.overrides]]
+module = ["sqlcipher3.*", "pypdfium2.*", "docx.*", "sounddevice.*", "psutil.*"]
+ignore_missing_imports = true

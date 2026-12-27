@@ -1,0 +1,1144 @@
+[
+ {
+  "id": "P-01",
+  "requirement": "Portable Windows app that runs from a USB drive, not a bootable system",
+  "source": "2",
+  "milestone": "M11",
+  "tests": [
+   "T-02",
+   "T-44"
+  ]
+ },
+ {
+  "id": "P-02",
+  "requirement": "Windows 10 and 11, subject to compatibility checks",
+  "source": "2",
+  "milestone": "M11, M12",
+  "tests": [
+   "T-44"
+  ]
+ },
+ {
+  "id": "P-03",
+  "requirement": "Independent of JARVIS: no shared memory or automatic communication",
+  "source": "2, 12",
+  "milestone": "M1 onward",
+  "tests": [
+   "T-48"
+  ]
+ },
+ {
+  "id": "P-04",
+  "requirement": "Combines local and cloud AI",
+  "source": "2",
+  "milestone": "M3–M5",
+  "tests": [
+   "T-18",
+   "T-21",
+   "T-26"
+  ]
+ },
+ {
+  "id": "P-05",
+  "requirement": "Normal use needs no administrator rights",
+  "source": "5",
+  "milestone": "M1 onward",
+  "tests": [
+   "T-05"
+  ]
+ },
+ {
+  "id": "P-06",
+  "requirement": "Portable paths",
+  "source": "5, 6",
+  "milestone": "M1",
+  "tests": [
+   "T-02"
+  ]
+ },
+ {
+  "id": "P-07",
+  "requirement": "Verify the real machine and usable capacity before making claims",
+  "source": "3",
+  "milestone": "M3, M11",
+  "tests": [
+   "T-18",
+   "T-19"
+  ]
+ },
+ {
+  "id": "C-01",
+  "requirement": "Natural language, with no rigid command syntax",
+  "source": "3",
+  "milestone": "M5",
+  "tests": [
+   "T-28"
+  ]
+ },
+ {
+  "id": "C-02",
+  "requirement": "Keeps context and follows follow-up instructions",
+  "source": "3",
+  "milestone": "M5",
+  "tests": [
+   "T-28"
+  ]
+ },
+ {
+  "id": "C-03",
+  "requirement": "Always says “Sir” in text, voice, notifications and every other user-facing message",
+  "source": "3, 12",
+  "milestone": "M1 onward",
+  "tests": [
+   "T-14"
+  ]
+ },
+ {
+  "id": "C-04",
+  "requirement": "Offers useful ideas, suggestions and alternatives when appropriate",
+  "source": "3",
+  "milestone": "M5",
+  "tests": [
+   "T-28"
+  ]
+ },
+ {
+  "id": "C-05",
+  "requirement": "Politely corrects mistakes in reasoning, code or plans, and explains why",
+  "source": "3",
+  "milestone": "M5",
+  "tests": [
+   "T-28"
+  ]
+ },
+ {
+  "id": "C-06",
+  "requirement": "Warns about risks and asks clarifying questions when needed",
+  "source": "3",
+  "milestone": "M5",
+  "tests": [
+   "T-28"
+  ]
+ },
+ {
+  "id": "C-07",
+  "requirement": "Separates facts, assumptions and uncertainty, and never pretends to know",
+  "source": "3, 12",
+  "milestone": "M5",
+  "tests": [
+   "T-28"
+  ]
+ },
+ {
+  "id": "C-08",
+  "requirement": "Never says an action succeeded when it failed",
+  "source": "3, 12",
+  "milestone": "M5, M9",
+  "tests": [
+   "T-29"
+  ]
+ },
+ {
+  "id": "C-09",
+  "requirement": "Reviews code and finds mistakes on request",
+  "source": "3",
+  "milestone": "M5",
+  "tests": [
+   "T-28"
+  ]
+ },
+ {
+  "id": "L-01",
+  "requirement": "llama.cpp or a validated alternative, with GGUF models, CPU first",
+  "source": "4, 5",
+  "milestone": "M3",
+  "tests": [
+   "T-18"
+  ]
+ },
+ {
+  "id": "L-02",
+  "requirement": "Finds models automatically and keeps them replaceable",
+  "source": "4, 6",
+  "milestone": "M3, M11",
+  "tests": [
+   "T-15",
+   "T-17"
+  ]
+ },
+ {
+  "id": "L-03",
+  "requirement": "Loads only when needed, unloads, adjustable context, low-memory behaviour",
+  "source": "4",
+  "milestone": "M3",
+  "tests": [
+   "T-15",
+   "T-16"
+  ]
+ },
+ {
+  "id": "L-04",
+  "requirement": "Watches resource use",
+  "source": "6",
+  "milestone": "M3",
+  "tests": [
+   "T-13",
+   "T-45"
+  ]
+ },
+ {
+  "id": "L-05",
+  "requirement": "Benchmarks a 3B–4B quantized model first, and 7B only if measurements justify it",
+  "source": "4, 12",
+  "milestone": "M3",
+  "tests": [
+   "T-18"
+  ]
+ },
+ {
+  "id": "L-06",
+  "requirement": "Measures RAM, CPU, load time, first-token delay, tokens per second and quality, with USB speed measured separately",
+  "source": "4",
+  "milestone": "M3, M11",
+  "tests": [
+   "T-18",
+   "T-19"
+  ]
+ },
+ {
+  "id": "L-07",
+  "requirement": "Makes no performance claim without repeatable measurements on the target PC",
+  "source": "5",
+  "milestone": "M3 onward",
+  "tests": [
+   "T-18",
+   "T-49"
+  ]
+ },
+ {
+  "id": "L-08",
+  "requirement": "Records each model’s source, version, licence and redistribution terms, and bundles weights only if allowed",
+  "source": "4, 9",
+  "milestone": "M3, M13",
+  "tests": [
+   "T-46"
+  ]
+ },
+ {
+  "id": "L-09",
+  "requirement": "Treats model files as untrusted",
+  "source": "5",
+  "milestone": "M3",
+  "tests": [
+   "T-17"
+  ]
+ },
+ {
+  "id": "K-01",
+  "requirement": "Provider-independent adapters",
+  "source": "5",
+  "milestone": "M4",
+  "tests": [
+   "T-21"
+  ]
+ },
+ {
+  "id": "K-02",
+  "requirement": "Credentials protected, never hardcoded and never logged",
+  "source": "5, 13",
+  "milestone": "M4",
+  "tests": [
+   "T-04",
+   "T-25"
+  ]
+ },
+ {
+  "id": "K-03",
+  "requirement": "Timeouts, retries, rate limits and cancellation",
+  "source": "6",
+  "milestone": "M4",
+  "tests": [
+   "T-21",
+   "T-22",
+   "T-23"
+  ]
+ },
+ {
+  "id": "K-04",
+  "requirement": "Usage and cost reporting where available",
+  "source": "6",
+  "milestone": "M4",
+  "tests": [
+   "T-24"
+  ]
+ },
+ {
+  "id": "K-05",
+  "requirement": "Local AI mode makes no cloud request, enforced at the network boundary",
+  "source": "4, 5, 12",
+  "milestone": "M1, M4",
+  "tests": [
+   "T-20"
+  ]
+ },
+ {
+  "id": "K-06",
+  "requirement": "Cloud AI mode uses the provider that the user selected and approved",
+  "source": "4",
+  "milestone": "M4",
+  "tests": [
+   "T-21",
+   "T-26"
+  ]
+ },
+ {
+  "id": "K-07",
+  "requirement": "Automatic mode picks a permitted engine from your settings and privacy rules",
+  "source": "4",
+  "milestone": "M5",
+  "tests": [
+   "T-26"
+  ]
+ },
+ {
+  "id": "K-08",
+  "requirement": "Fallback between engines, with cancellation",
+  "source": "5, 7",
+  "milestone": "M5",
+  "tests": [
+   "T-23",
+   "T-26"
+  ]
+ },
+ {
+  "id": "K-09",
+  "requirement": "Every mode has clear activation, status, permission and shutdown controls, and the active mode is always visible",
+  "source": "4",
+  "milestone": "M2 onward",
+  "tests": [
+   "T-13",
+   "T-36"
+  ]
+ },
+ {
+  "id": "K-10",
+  "requirement": "Standard mode for normal text conversation",
+  "source": "4",
+  "milestone": "M5",
+  "tests": [
+   "T-28"
+  ]
+ },
+ {
+  "id": "E-01",
+  "requirement": "Persistent memory only with your approval",
+  "source": "2, 6",
+  "milestone": "M6",
+  "tests": [
+   "T-30"
+  ]
+ },
+ {
+  "id": "E-02",
+  "requirement": "Review, edit and delete controls for history and memory",
+  "source": "6, 7",
+  "milestone": "M6",
+  "tests": [
+   "T-30"
+  ]
+ },
+ {
+  "id": "E-03",
+  "requirement": "Safe reading of PDF, DOCX and TXT files",
+  "source": "5, 6",
+  "milestone": "M6",
+  "tests": [
+   "T-31"
+  ]
+ },
+ {
+  "id": "E-04",
+  "requirement": "Local search and retrieval",
+  "source": "5, 6",
+  "milestone": "M6",
+  "tests": [
+   "T-32"
+  ]
+ },
+ {
+  "id": "E-05",
+  "requirement": "Answers from documents carry citations",
+  "source": "6",
+  "milestone": "M6",
+  "tests": [
+   "T-32"
+  ]
+ },
+ {
+  "id": "E-06",
+  "requirement": "Private documents and memory never go to the cloud without explicit consent",
+  "source": "5, 13",
+  "milestone": "M5, M6",
+  "tests": [
+   "T-26",
+   "T-27"
+  ]
+ },
+ {
+  "id": "E-07",
+  "requirement": "Conversation history",
+  "source": "6",
+  "milestone": "M6",
+  "tests": [
+   "T-30"
+  ]
+ },
+ {
+  "id": "V-01",
+  "requirement": "Online speech recognition and speech output in the first scope",
+  "source": "2, 6",
+  "milestone": "M7",
+  "tests": [
+   "T-21",
+   "T-33"
+  ]
+ },
+ {
+  "id": "V-02",
+  "requirement": "Voice Mode is OFF by default and at every start. OFF means no microphone access and no wake-word monitoring: the listening process does not run",
+  "source": "2, 7",
+  "milestone": "M7",
+  "tests": [
+   "T-33",
+   "T-51"
+  ],
+  "was": "Voice is OFF by default, and OFF means no microphone capture",
+  "changed": "user message of 2026-12-27"
+ },
+ {
+  "id": "V-03",
+  "requirement": "Voice starts only after an explicit action: Hands-Free for Voice Mode, or the microphone button for one conversation",
+  "source": "4, 6",
+  "milestone": "M7",
+  "tests": [
+   "T-33",
+   "T-51"
+  ],
+  "was": "Explicit microphone permission, and Hands-Free only after activation",
+  "changed": "user message of 2026-12-27"
+ },
+ {
+  "id": "V-04",
+  "requirement": "Visible listening indicator",
+  "source": "6",
+  "milestone": "M7",
+  "tests": [
+   "T-33"
+  ]
+ },
+ {
+  "id": "V-05",
+  "requirement": "Turning voice off, muting, locking the PC or sleep closes the microphone immediately",
+  "source": "7",
+  "milestone": "M7",
+  "tests": [
+   "T-34",
+   "T-54",
+   "T-55"
+  ],
+  "was": "Turning voice off stops capture immediately",
+  "changed": "user message of 2026-12-27"
+ },
+ {
+  "id": "V-06",
+  "requirement": "Understands images you upload",
+  "source": "4, 12",
+  "milestone": "M8",
+  "tests": [
+   "T-35"
+  ]
+ },
+ {
+  "id": "V-07",
+  "requirement": "Uses screenshots or screen input only when you share them, and shows that vision is active",
+  "source": "4, 8",
+  "milestone": "M8",
+  "tests": [
+   "T-35"
+  ]
+ },
+ {
+  "id": "V-08",
+  "requirement": "No hidden microphone use, screen capture or recording. Sound heard before the phrase is never sent, saved or shown",
+  "source": "4, 13",
+  "milestone": "M7, M8",
+  "tests": [
+   "T-33",
+   "T-35",
+   "T-51",
+   "T-53"
+  ],
+  "was": "No hidden microphone use, screen capture or recording",
+  "changed": "user message of 2026-12-27"
+ },
+ {
+  "id": "V-09",
+  "requirement": "While Voice Mode waits, only a small, still bar and a tray icon are shown: no assistant window and no animation",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-52"
+  ]
+ },
+ {
+  "id": "V-10",
+  "requirement": "The exact phrase “Hey, ULTRON” is recognised on this PC, without the internet",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-53",
+   "T-60",
+   "T-61"
+  ]
+ },
+ {
+  "id": "V-11",
+  "requirement": "After the phrase the assistant popup opens and ULTRON listens, answers and waits for a follow-up question",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-52"
+  ]
+ },
+ {
+  "id": "V-12",
+  "requirement": "After goodbye or the chosen quiet time the popup closes and ULTRON waits for the phrase again",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-52"
+  ]
+ },
+ {
+  "id": "V-13",
+  "requirement": "Microphone state, Mute and Stop are visible and one click away in every state of Voice Mode",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-54"
+  ]
+ },
+ {
+  "id": "V-14",
+  "requirement": "No sound goes online for wake-word detection. Only speech after the phrase may use the approved online voice service",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-51",
+   "T-53"
+  ]
+ },
+ {
+  "id": "V-15",
+  "requirement": "In Local AI mode the phrase opens the popup for typing, and no speech goes online at all",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-53"
+  ]
+ },
+ {
+  "id": "V-16",
+  "requirement": "Wake-word engines are chosen by measured misses, false alarms, noise, processor and memory use, licence and privacy",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-58",
+   "T-60",
+   "T-61",
+   "T-62"
+  ]
+ },
+ {
+  "id": "A-01",
+  "requirement": "Opens approved apps, files, folders and websites from natural language",
+  "source": "3, 12",
+  "milestone": "M9",
+  "tests": [
+   "T-36",
+   "T-37"
+  ]
+ },
+ {
+  "id": "A-02",
+  "requirement": "Finds files on request, such as the latest database backup",
+  "source": "3",
+  "milestone": "M9",
+  "tests": [
+   "T-37"
+  ]
+ },
+ {
+  "id": "A-03",
+  "requirement": "Opens a site and runs a search, such as YouTube",
+  "source": "3",
+  "milestone": "M9",
+  "tests": [
+   "T-36"
+  ]
+ },
+ {
+  "id": "A-04",
+  "requirement": "Fixed flow: interpret, validate target, check permission, assess risk, confirm, execute, verify, report to Sir",
+  "source": "3",
+  "milestone": "M9",
+  "tests": [
+   "T-29",
+   "T-36"
+  ]
+ },
+ {
+  "id": "A-05",
+  "requirement": "Clearly identified ordinary targets may open directly under your settings",
+  "source": "3",
+  "milestone": "M9",
+  "tests": [
+   "T-36"
+  ]
+ },
+ {
+  "id": "A-06",
+  "requirement": "Specific confirmation for unknown programs, downloads, installs, terminal commands, destructive changes, privileged operations and system settings",
+  "source": "3",
+  "milestone": "M9",
+  "tests": [
+   "T-36",
+   "T-37"
+  ]
+ },
+ {
+  "id": "A-07",
+  "requirement": "No unrestricted terminal, file changes or automation",
+  "source": "13",
+  "milestone": "M9",
+  "tests": [
+   "T-36",
+   "T-38"
+  ]
+ },
+ {
+  "id": "A-08",
+  "requirement": "Pilot runs controlled multi-step workflows that you approved",
+  "source": "4, 6",
+  "milestone": "M9",
+  "tests": [
+   "T-39"
+  ]
+ },
+ {
+  "id": "A-09",
+  "requirement": "Pilot stays disabled until its security tests pass",
+  "source": "4, 12",
+  "milestone": "M9",
+  "tests": [
+   "T-38",
+   "T-39"
+  ]
+ },
+ {
+  "id": "A-10",
+  "requirement": "Pilot can be cancelled, and each action is verified",
+  "source": "7, 8",
+  "milestone": "M9",
+  "tests": [
+   "T-39"
+  ]
+ },
+ {
+  "id": "A-11",
+  "requirement": "Audit records for sensitive actions, without secrets",
+  "source": "5",
+  "milestone": "M9, M10",
+  "tests": [
+   "T-40"
+  ]
+ },
+ {
+  "id": "U-01",
+  "requirement": "Floating, movable and resizable window",
+  "source": "4",
+  "milestone": "M2",
+  "tests": [
+   "T-09"
+  ]
+ },
+ {
+  "id": "U-02",
+  "requirement": "The default theme follows the user's reference image: near black with a red glow, orange-red typewriter headings, thin framed panels with two lit corners",
+  "source": "3",
+  "milestone": "M2",
+  "tests": [
+   "T-12",
+   "T-59"
+  ],
+  "was": "Matte black and graphite, deep crimson accent, restrained glow",
+  "changed": "user message of 2026-12-27"
+ },
+ {
+  "id": "U-03",
+  "requirement": "A glowing particle core inside instrument rings, as in the reference image, made with original drawings",
+  "source": "3",
+  "milestone": "M2",
+  "tests": [
+   "T-10",
+   "T-59"
+  ],
+  "was": "Distinctive animated central reactor",
+  "changed": "user message of 2026-12-27"
+ },
+ {
+  "id": "U-04",
+  "requirement": "Transcript left, status right, command input at the bottom",
+  "source": "4",
+  "milestone": "M2",
+  "tests": [
+   "T-09"
+  ]
+ },
+ {
+  "id": "U-05",
+  "requirement": "Shows identity, online state, CPU, RAM, active model, engine, provider, voice, runtime information, mode and privacy",
+  "source": "4",
+  "milestone": "M2, M3",
+  "tests": [
+   "T-13"
+  ]
+ },
+ {
+  "id": "U-06",
+  "requirement": "Settings, permissions and shutdown controls",
+  "source": "4",
+  "milestone": "M2",
+  "tests": [
+   "T-01",
+   "T-36"
+  ]
+ },
+ {
+  "id": "U-07",
+  "requirement": "Balanced transitions, with no excessive flashing or constant pulsing",
+  "source": "4",
+  "milestone": "M2",
+  "tests": [
+   "T-10",
+   "T-11"
+  ]
+ },
+ {
+  "id": "U-08",
+  "requirement": "Readable type, accessible contrast and reduced-motion support",
+  "source": "4",
+  "milestone": "M2",
+  "tests": [
+   "T-11",
+   "T-12"
+  ]
+ },
+ {
+  "id": "U-09",
+  "requirement": "Original design with no copied assets or layout",
+  "source": "3, 12",
+  "milestone": "M2, M13",
+  "tests": [
+   "T-46"
+  ]
+ },
+ {
+  "id": "U-10",
+  "requirement": "The look can be changed through theme files that hold colours, fonts and simple choices, and never code",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-59"
+  ]
+ },
+ {
+  "id": "U-11",
+  "requirement": "Every theme is checked: text contrast of at least 4.5 to 1, or the theme is refused",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-12",
+   "T-59"
+  ]
+ },
+ {
+  "id": "U-12",
+  "requirement": "The Crimson Reactor theme stays available but is no longer the default",
+  "source": "user message of 2026-12-27",
+  "milestone": "M14",
+  "tests": [
+   "T-59"
+  ]
+ },
+ {
+  "id": "X-01",
+  "requirement": "Established, reviewed cryptography only, never custom",
+  "source": "5, 13",
+  "milestone": "M4, M10",
+  "tests": [
+   "T-06",
+   "T-41"
+  ]
+ },
+ {
+  "id": "X-02",
+  "requirement": "Authenticated encryption and Argon2id password derivation",
+  "source": "5",
+  "milestone": "M4, M10",
+  "tests": [
+   "T-41"
+  ]
+ },
+ {
+  "id": "X-03",
+  "requirement": "Encrypted private storage",
+  "source": "6, 12",
+  "milestone": "M10",
+  "tests": [
+   "T-25",
+   "T-41"
+  ]
+ },
+ {
+  "id": "X-04",
+  "requirement": "Checks file types, and treats documents, models and external content as untrusted",
+  "source": "5",
+  "milestone": "M3, M6, M9",
+  "tests": [
+   "T-17",
+   "T-31",
+   "T-38"
+  ]
+ },
+ {
+  "id": "X-05",
+  "requirement": "Integrity checks, backup and tested recovery",
+  "source": "5, 6",
+  "milestone": "M10",
+  "tests": [
+   "T-08",
+   "T-42"
+  ]
+ },
+ {
+  "id": "X-06",
+  "requirement": "Safe shutdown and safe-eject guidance",
+  "source": "6, 7",
+  "milestone": "M1, M10, M11",
+  "tests": [
+   "T-01",
+   "T-43"
+  ]
+ },
+ {
+  "id": "X-07",
+  "requirement": "Never promises zero Windows traces",
+  "source": "6, 13",
+  "milestone": "M13",
+  "tests": [
+   "T-47"
+  ]
+ },
+ {
+  "id": "X-08",
+  "requirement": "Audit events without secrets or unneeded private content",
+  "source": "5",
+  "milestone": "M10",
+  "tests": [
+   "T-04",
+   "T-40"
+  ]
+ },
+ {
+  "id": "G-01",
+  "requirement": "No USB formatting, partitioning, copying, encryption or file creation without specific approval",
+  "source": "added in M0",
+  "milestone": "6, 13",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "G-02",
+  "requirement": "No software installs, Windows settings, registry or service changes without specific approval",
+  "source": "added in M0",
+  "milestone": "6, 13",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "G-03",
+  "requirement": "No changes to existing folders or projects without specific approval",
+  "source": "added in M0",
+  "milestone": "6, 13",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "G-04",
+  "requirement": "No GitHub push or public release without explicit approval",
+  "source": "added in M0",
+  "milestone": "6, 13",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "G-05",
+  "requirement": "Before any device operation: state target, action, consequences, backup and rollback, then ask",
+  "source": "added in M0",
+  "milestone": "6, 14",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "G-06",
+  "requirement": "Milestone approval is not device approval",
+  "source": "added in M0",
+  "milestone": "6, 14",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "G-07",
+  "requirement": "Report PASS, FAIL or BLOCKED for every milestone, list tests NOT RUN, then stop for approval",
+  "source": "added in M0",
+  "milestone": "7, 13",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "G-08",
+  "requirement": "Never invent tests, benchmarks, compatibility or progress",
+  "source": "added in M0",
+  "milestone": "7, 13",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "N-01",
+  "requirement": "Launcher, lifecycle, configuration, diagnostics, logging and error handling",
+  "source": "5, 6",
+  "milestone": "M1",
+  "tests": [
+   "T-01",
+   "T-03",
+   "T-04"
+  ]
+ },
+ {
+  "id": "N-02",
+  "requirement": "Typed internal interfaces",
+  "source": "6",
+  "milestone": "M1",
+  "tests": [
+   "T-06"
+  ]
+ },
+ {
+  "id": "N-03",
+  "requirement": "SQLite with managed schema versions",
+  "source": "5",
+  "milestone": "M1, M6",
+  "tests": [
+   "T-07",
+   "T-08"
+  ]
+ },
+ {
+  "id": "N-04",
+  "requirement": "Unit, integration, interface, end-to-end, security and regression tests with pytest",
+  "source": "5, 7",
+  "milestone": "M1 onward",
+  "tests": [
+   "T-50"
+  ]
+ },
+ {
+  "id": "N-05",
+  "requirement": "Ruff and a type checker",
+  "source": "5",
+  "milestone": "M1",
+  "tests": [
+   "T-06"
+  ]
+ },
+ {
+  "id": "N-06",
+  "requirement": "Validated portable packaging",
+  "source": "5",
+  "milestone": "M11",
+  "tests": [
+   "T-44"
+  ]
+ },
+ {
+  "id": "N-07",
+  "requirement": "GitHub Actions for repeatable checks, once pushing is approved",
+  "source": "5",
+  "milestone": "M13, or earlier by D2",
+  "tests": [
+   "T-50"
+  ]
+ },
+ {
+  "id": "N-08",
+  "requirement": "Checks compatibility, maintenance, advisories and licences before pinning, and avoids unneeded packages",
+  "source": "5, 12",
+  "milestone": "M1 onward",
+  "tests": [
+   "T-46"
+  ]
+ },
+ {
+  "id": "DOC-01",
+  "requirement": "Complete, equivalent English and Bangla manuals with matching warnings",
+  "source": "8",
+  "milestone": "M13",
+  "tests": [
+   "T-47"
+  ]
+ },
+ {
+  "id": "DOC-02",
+  "requirement": "Manuals cover all listed topics, from USB preparation to FAQ",
+  "source": "8",
+  "milestone": "M13",
+  "tests": [
+   "T-47"
+  ]
+ },
+ {
+  "id": "DOC-03",
+  "requirement": "Developer, security, privacy, testing, build and release documents",
+  "source": "8",
+  "milestone": "M13",
+  "tests": [
+   "T-47"
+  ]
+ },
+ {
+  "id": "DOC-04",
+  "requirement": "Real product screenshots only, with planned features clearly labelled",
+  "source": "9",
+  "milestone": "M13",
+  "tests": [
+   "T-47"
+  ]
+ },
+ {
+  "id": "DOC-05",
+  "requirement": "Clean public repository, separate from private runtime data",
+  "source": "9, 10",
+  "milestone": "M13",
+  "tests": [
+   "T-46"
+  ]
+ },
+ {
+  "id": "DOC-06",
+  "requirement": "Compare MIT, Apache-2.0 and GPL-3.0, with your final decision",
+  "source": "9",
+  "milestone": "M13",
+  "tests": [
+   "T-46"
+  ]
+ },
+ {
+  "id": "DOC-07",
+  "requirement": "No keys, private data, logs, databases, vault data or unlicensed assets in the repository",
+  "source": "9, 14",
+  "milestone": "M13",
+  "tests": [
+   "T-46"
+  ]
+ },
+ {
+  "id": "DOC-08",
+  "requirement": "Name and trademark review",
+  "source": "9",
+  "milestone": "M13",
+  "tests": [
+   "T-46"
+  ]
+ },
+ {
+  "id": "DOC-09",
+  "requirement": "Separate approvals for technical readiness, repository contents and publication",
+  "source": "9",
+  "milestone": "M13",
+  "tests": [
+   "T-49"
+  ]
+ },
+ {
+  "id": "S-01",
+  "requirement": "Text inside documents, images and web pages can never start an action",
+  "source": "added in M0",
+  "milestone": "M1",
+  "tests": [
+   "T-38"
+  ],
+  "reason": "Hidden instructions are a known way to misuse assistants"
+ },
+ {
+  "id": "S-02",
+  "requirement": "Every piece of data carries a privacy level based on where it came from",
+  "source": "added in M0",
+  "milestone": "M1",
+  "tests": [
+   "T-26"
+  ],
+  "reason": "Automatic mode must not guess what is private"
+ },
+ {
+  "id": "S-03",
+  "requirement": "Vault core built before the first API key is stored",
+  "source": "added in M0",
+  "milestone": "M1",
+  "tests": [
+   "T-25",
+   "T-41"
+  ],
+  "reason": "Closes the gap between M4 and M10"
+ },
+ {
+  "id": "S-04",
+  "requirement": "A printed recovery key",
+  "source": "added in M0",
+  "milestone": "M1",
+  "tests": [
+   "T-41",
+   "T-42"
+  ],
+  "reason": "A forgotten password would otherwise lose the vault for good"
+ },
+ {
+  "id": "S-06",
+  "requirement": "A cost cap that blocks further cloud use when reached",
+  "source": "added in M0",
+  "milestone": "M4",
+  "tests": [
+   "T-22",
+   "T-24"
+  ],
+  "reason": "Prevents surprise charges"
+ }
+]

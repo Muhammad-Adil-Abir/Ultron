@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-27 13:35:31",
+ "system": "Windows-10-10.0.19043-SP0",
+ "python": "3.14.6",
+ "qt_platform": "windows",
+ "tests": {
+  "T-02": [
+   {
+    "test": "tests/e2e/test_windows_package.py::test_everything_works_from_the_packaged_program",
+    "status": "PASS",
+    "seconds": 49.812,
+    "note": ""
+   },
+   {
+    "test": "tests/e2e/test_windows_package.py::test_nothing_was_written_into_the_program_folders",
+    "status": "PASS",
+    "seconds": 5.175,
+    "note": ""
+   },
+   {
+    "test": "tests/e2e/test_windows_package.py::test_the_folder_can_move",
+    "status": "PASS",
+    "seconds": 1.966,
+    "note": ""
+   }
+  ],
+  "T-05": [
+   {
+    "test": "tests/e2e/test_windows_package.py::test_program_asks_for_no_special_rights",
+    "status": "PASS",
+    "seconds": 0.001,
+    "note": ""
+   }
+  ],
+  "T-43": [
+   {
+    "test": "tests/e2e/test_windows_package.py::test_changed_and_planted_files_are_reported",
+    "status": "PASS",
+    "seconds": 0.578,
+    "note": ""
+   }
+  ],
+  "T-44": [
+   {
+    "test": "tests/e2e/test_windows_package.py::test_everything_works_from_the_packaged_program",
+    "status": "PASS",
+    "seconds": 49.812,
+    "note": ""
+   }
+  ],
+  "T-46": [
+   {
+    "test": "tests/e2e/test_windows_package.py::test_changed_and_planted_files_are_reported",
+    "status": "PASS",
+    "seconds": 0.578,
+    "note": ""
+   }
+  ]
+ }
+}
