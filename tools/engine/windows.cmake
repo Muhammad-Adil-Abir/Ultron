@@ -1,0 +1,13 @@
+# Cross-compiles for Windows x64 with Zig. The small tool scripts are written by build_engine.sh.
+set(CMAKE_SYSTEM_NAME Windows)
+set(CMAKE_SYSTEM_PROCESSOR x86_64)
+if(DEFINED ULTRON_TOOLS)
+  set(ENV{ULTRON_TOOLS} "${ULTRON_TOOLS}")
+endif()
+set(TOOLS "$ENV{ULTRON_TOOLS}")
+set(CMAKE_C_COMPILER "${TOOLS}/zig-cc")
+set(CMAKE_CXX_COMPILER "${TOOLS}/zig-c++")
+set(CMAKE_AR "${TOOLS}/zig-ar")
+set(CMAKE_RANLIB "${TOOLS}/zig-ranlib")
+set(CMAKE_RC_COMPILER "${TOOLS}/zig-rc")
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)

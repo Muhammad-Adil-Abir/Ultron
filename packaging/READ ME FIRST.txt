@@ -1,0 +1,14 @@
+ULTRON - portable AI assistant for Windows 10 and 11 (64-bit)
+
+1. Copy the whole ULTRON folder to your PC or USB drive. Do not run it from inside the ZIP file.
+2. If you downloaded the starter model ZIP, extract it so that its "models" folder joins the one here.
+3. Open ULTRON.exe. No installation and no administrator rights are needed.
+
+Windows may say "Windows protected your PC", because this build is not signed by a known publisher.
+Please compare the file with SHA256SUMS.txt before you choose "More info" and "Run anyway".
+
+Manuals:  docs\user-manual\english   and   docs\user-manual\bangla
+Help with problems:  docs\user-manual\english\troubleshooting.html
+Licences:  docs\licenses
+
+Before you unplug a USB drive, press "Shut down safely" in ULTRON and then use "Eject" in Windows.
