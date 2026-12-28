@@ -1,0 +1,31 @@
+NO LICENCE HAS BEEN CHOSEN YET
+
+All rights are reserved by the owner of this repository. Until a licence is
+chosen, nobody else has permission to use, copy, change or share ULTRON's own
+code, apart from what the law and GitHub's terms allow.
+
+Parts made by others keep their own licences. They are listed in
+THIRD_PARTY_NOTICES.md, with the full texts in packaging/licences.
+
+
+FOR THE OWNER: HOW TO CHOOSE
+
+People may only use the project freely when this file holds a real licence.
+The project recommends Apache-2.0. It allows free use, has a clear patent rule,
+and fits with every part that ULTRON contains.
+
+  Apache-2.0   Free use, also in closed products. Clear patent rule.
+  MIT          Free use, also in closed products. Very short.
+  GPL-3.0      Free use, but changed versions must stay open when shared.
+
+To add one on the GitHub website:
+
+  1. Open this file, and delete it with the menu at the top right.
+  2. Choose "Add file", then "Create new file", and type the name LICENSE.
+  3. Press "Choose a license template", pick one, and fill in the year and the
+     name of the copyright holder.
+  4. Commit the file. Then update the section "Licence" in README.md and the
+     note at the top of CONTRIBUTING.md.
+
+More about the options: docs/release/LICENSE_DECISION.md
+This text is not legal advice.
