@@ -1,0 +1,10 @@
+{
+ "name": "Neural Interface",
+ "back": "#060505", "panel": "#0E0908", "raised": "#1D1210", "text": "#F6F0ED", "quiet": "#B3A7A3",
+ "accent": "#C2321A", "bright": "#FF4A2A", "accent_text": "#FF6A47", "warning": "#F0B45C", "good": "#86C5A2",
+ "line": "#3A1B16", "edge": "#96402F", "on_accent": "#FFFFFF",
+ "frame": "#8C2A1B", "corner": "#FF7A4D", "glow": "#7A1206",
+ "core": "particles", "core_colours": ["#1E0202", "#8E1008", "#EA341A", "#FF8D47", "#FFF1D2"],
+ "corners": true, "grid": true, "capitals": true, "radius": 9,
+ "heading_fonts": ["JetBrains Mono"], "text_fonts": ["Inter"], "mono_fonts": ["JetBrains Mono"]
+}

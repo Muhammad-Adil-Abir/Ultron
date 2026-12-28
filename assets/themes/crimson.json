@@ -1,0 +1,10 @@
+{
+ "name": "Crimson Reactor",
+ "back": "#0B0A0C", "panel": "#151417", "raised": "#1E1C20", "text": "#EDE8E6", "quiet": "#A79FA3",
+ "accent": "#B3122B", "bright": "#E0293F", "accent_text": "#FF6B6F", "warning": "#E3A857", "good": "#7FB69A",
+ "line": "#2A262B", "edge": "#6E666B", "on_accent": "#FFFFFF",
+ "frame": "#38323A", "corner": "#E0293F", "glow": "#2A0A12",
+ "core": "aperture", "core_colours": ["#1E0206", "#6B0D1E", "#D3203A", "#FF8A84", "#FFD9D2"],
+ "corners": false, "grid": false, "capitals": false, "radius": 9,
+ "heading_fonts": ["Barlow Condensed"], "text_fonts": ["Barlow"], "mono_fonts": ["Cascadia Mono", "Consolas", "DejaVu Sans Mono"]
+}
