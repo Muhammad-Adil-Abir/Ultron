@@ -1,0 +1,47 @@
+{
+  "checked": "2026-12-27",
+  "models": [
+    {
+      "id": "qwen3.5-4b",
+      "name": "Qwen3.5 4B (recommended)",
+      "file": "Qwen3.5-4B-Q4_K_M.gguf",
+      "kind": "chat",
+      "size": 2740937888,
+      "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+      "licence": "Apache-2.0",
+      "licence_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "maker": "Qwen (Alibaba Cloud), converted by Unsloth",
+      "source": "huggingface.co/unsloth/Qwen3.5-4B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_K_M.gguf",
+      "note": "Main local model for a 16 GB PC. Good English chat and code help. Bangla is limited."
+    },
+    {
+      "id": "qwen3.5-4b-vision",
+      "name": "Qwen3.5 4B vision add-on",
+      "file": "mmproj-F16.gguf",
+      "kind": "vision",
+      "size": 672423616,
+      "sha256": "cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864",
+      "licence": "Apache-2.0",
+      "licence_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "maker": "Qwen (Alibaba Cloud), converted by Unsloth",
+      "source": "huggingface.co/unsloth/Qwen3.5-4B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/main/mmproj-F16.gguf",
+      "note": "Lets Qwen3.5 4B look at images on this PC, with nothing sent online."
+    },
+    {
+      "id": "smollm2-135m",
+      "name": "SmolLM2 135M (starter)",
+      "file": "SmolLM2-135M-Instruct.Q4_1.gguf",
+      "kind": "chat",
+      "size": 98362432,
+      "sha256": "b179c9523d0e6a0f98a330c7562b682750a6f8c8c15e5bc70ea373728110db53",
+      "licence": "Apache-2.0",
+      "licence_url": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct",
+      "maker": "Hugging Face, converted by QuantFactory",
+      "source": "PyPI package llm-smollm2 0.1.2",
+      "url": "https://huggingface.co/QuantFactory/SmolLM2-135M-Instruct-GGUF/resolve/main/SmolLM2-135M-Instruct.Q4_1.gguf",
+      "note": "Tiny model that proves offline AI works. Its answers are often wrong; replace it with a larger model."
+    }
+  ]
+}
